@@ -1,0 +1,24 @@
+site:
+  transcripts_url: "https://fs.blog/prime-podcast-transcripts/"
+  login_url: "https://farnamstreet.memberful.com/auth/sign_in"
+auth:
+  op_item: "op://Shared/Farnam Street"
+  username_field: "username"
+  password_field: "password"
+paths:
+  episodes_dir: "episodes"
+openai:
+  summary_model: "gpt-4o-mini"
+  qa_model: "gpt-4o-mini"
+  embedding_model: "text-embedding-3-small"
+  temperature: 0.2
+  summary_chunk_chars: 12000
+  embedding_chunk_chars: 6000
+  qa_top_k: 5
+local_llm:
+  # Ollama models for local LLM
+  qa_model: "llama3.2:3b"  # Model for Q&A (can use llama3.2:1b, mistral, etc.)
+  embedding_model: "nomic-embed-text"  # Embedding model
+  temperature: 0.2
+  embedding_chunk_chars: 6000
+  qa_top_k: 5

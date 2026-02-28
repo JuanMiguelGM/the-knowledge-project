@@ -1,0 +1,39 @@
+# --- COPYRIGHTED CONTENT — never commit ---
+# Transcripts are property of Farnam Street / The Knowledge Project.
+# Extraction JSONs are derivatives of copyrighted transcripts.
+episodes/
+
+# --- DERIVED DATA — generated locally, not for distribution ---
+data/
+index_local/
+
+# --- SECRETS ---
+.env
+tmp/
+
+# --- PYTHON ---
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# --- NODE ---
+node_modules/
+
+# --- RUBY ---
+.ruby-lsp/
+
+# --- PLANNING DOCS ---
+.agents/
+
+# --- CLAUDE CODE ---
+.claude/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

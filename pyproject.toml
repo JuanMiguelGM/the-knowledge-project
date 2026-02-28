@@ -1,0 +1,25 @@
+[project]
+name = "the-knowledge-project"
+version = "0.1.0"
+description = "Personal knowledge base from The Knowledge Project podcast transcripts"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.0.0",
+    "openai>=1.0.0",
+    "ollama>=0.4.0",
+    "streamlit>=1.40.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["knowledge*", "app*"]
+
+[tool.ruff]
+line-length = 100
